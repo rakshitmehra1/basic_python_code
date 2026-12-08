@@ -1,0 +1,7 @@
+text
+Laptop.850.00
+mouse,25.50
+keyboard,invalid_price
+monitor,320.00
+corruptedLineWithoutComma
+USB Cable,12.00

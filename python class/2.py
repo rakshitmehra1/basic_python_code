@@ -1,0 +1,1 @@
+print('String Manipulation exercise\nstring concatenation is done with "+" sign\neg. print("hello"+"Rakshit")\nNew line can be created with backslash and n')
